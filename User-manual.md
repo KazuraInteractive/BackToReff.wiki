@@ -54,39 +54,39 @@
 4.4.	Игровой процесс
 4.4.1.	Управление
 Управление персонажем (Рис. 3) осуществляется при помощи стрелок (Рис. 4). Кнопки «Вправо» и «Влево» означают движение в соответствующем направлении. Прыжок осуществляется нажатием на любую свободную часть экрана.
-![](https://github.com/KazuraInteractive/BackToReff/blob/master/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6.png?raw=true)
+![Персонаж](https://github.com/KazuraInteractive/BackToReff/blob/master/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6.png?raw=true)
 Рисунок 3 - главный персонаж
-![](https://github.com/KazuraInteractive/BackToReff/blob/master/UI/left.png?raw=true)
-![](https://github.com/KazuraInteractive/BackToReff/blob/master/UI/right.png?raw=true)
+![Кнопка  «Влево»](https://github.com/KazuraInteractive/BackToReff/blob/master/UI/left.png?raw=true)
+![Кнопка  «Вправо»](https://github.com/KazuraInteractive/BackToReff/blob/master/UI/right.png?raw=true)
 Рисунок 4 – кнопки «Влево» и «Вправо»
 
 4.4.2.	 Пауза
 При нажатии кнопки «Пауза» (Рис. 5) осуществляется приостановка игрового процесса.
-![](https://github.com/KazuraInteractive/BackToReff/blob/master/UI/pause.png?raw=true)
+![Кнопка «Пауза»](https://github.com/KazuraInteractive/BackToReff/blob/master/UI/pause.png?raw=true)
 Рисунок 5 – кнопка «Пауза»
 4.4.3.	Блоки
 Персонаж может перемещаться по различным блокам  (Рис. 6). При падении персонажа с блоков, если снизу нет другого блока, игрок теряет жизнь (см. п.4.4.4) и восстанавливается в начале уровня или на чекпоинте (см. п. 4.4.7).
-![](https://github.com/KazuraInteractive/BackToReff/blob/master/%D1%80%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8%20%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F/6.jpg?raw=true)   
+![блоки «Земля», «Листок», «Решетка»](https://github.com/KazuraInteractive/BackToReff/blob/master/%D1%80%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8%20%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F/6.jpg?raw=true)   
 Рисунок 6 – блоки «Земля», «Листок», «Решетка»
 4.4.4.	Счетчик жизней 
 Изначально у игрока есть 3 жизни, т.е. попыток пройти игру (Рис. 7), что указано в левом верхнем углу экрана. Жизни теряются при столкновении с опасными препятствиями и врагами (см п. 4.5.2, п.4.5.3, 4.5.6), а также при падении. При нахождении дополнительной жизни одна жизнь возвращается в счетчик.
- 
+ ![Иконка «Жизнь»](https://github.com/KazuraInteractive/BackToReff/blob/master/%D1%80%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8%20%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F/7.jpg?raw=true)
 Рисунок 7 – Иконка «Жизнь»
 4.4.5.	 Враги
 При встрече персонажа с врагом (Рис. 8) он теряет одну жизнь. Некоторых врагов можно убить, прыгнув на них сверху.
-  
+  ![Враги «Муравей» и «Муха»](https://github.com/KazuraInteractive/BackToReff/blob/master/%D1%80%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8%20%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F/8.jpg?raw=true)
 Рисунок 8 – Враги «Муравей» и «Муха»
 4.4.6.	Препятствия
 При встрече персонажа с препятствием (Рис. 9) он теряет одну жизнь. Препятствия необходимо обойти. 
- 
+ ![Препятствие «Осколок»](https://github.com/KazuraInteractive/BackToReff/blob/master/%D1%80%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8%20%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F/9.jpg?raw=true)
 Рисунок 9 – Препятствие «Осколок»
 4.4.7.	Чекпоинт
 При прохождении чекпоинта (Рис. 10) персонаж восстанавливается на этом месте при потере жизни.
- 
+ ![Чекпоинт](https://github.com/KazuraInteractive/BackToReff/blob/master/%D1%80%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8%20%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F/10.jpg?raw=true)
 Рисунок 10– Чекпоинт
 4.4.8.	Босс
 Босс (Рис. 11) является финальным врагом на участке повышенной сложности на каждом уровне. При столкновении с боссом персонаж теряет одну жизнь.
- 
+ ![Босс «Птица»](https://github.com/KazuraInteractive/BackToReff/blob/master/%D0%92%D1%80%D0%B0%D0%B3%D0%B8/%D0%BF%D1%82%D0%B8%D1%86%D0%B0.png?raw=true)
 Рисунок 11 – Босс «Птица»
 5.	Аварийные ситуации.
 При сбое в работе аппаратуры восстановление нормальной  игры «Back to reff»  должно производиться после перезапуска игры. При ошибках в работе аппаратных средств  и программного обеспечения, восстановление работоспособности игры «Back to reff»  возлагается на операционную систему.
